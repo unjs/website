@@ -1,5 +1,6 @@
 {
   "extends": [
-    "github>barbapapazes/renovate-config"
+    "github>barbapapazes/renovate-config",
+    ":disableDependencyDashboard"
   ]
 }
